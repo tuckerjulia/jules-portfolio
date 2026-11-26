@@ -61,10 +61,8 @@ export default function Home() {
           <div className="grid md:grid-cols-[200px_1fr] gap-8 md:gap-16 items-start">
             <p className="text-xs tracking-[0.2em] uppercase text-sage font-semibold pt-1">Work Experience</p>
             <div className="space-y-6">
-              <WorkEntry dates={['Sep 2026 –', 'Present']} company="Mehrai Design" role="Freelance Interior Designer · London" />
-
               <WorkEntry dates={['Jun 2026 –', 'Present']} company="Artala" role="Freelance Social Media Consultant · Remote">
-                <p className="text-xs font-light text-stone/70 leading-relaxed text-justify">Supported a boutique U.S.-based interior design studio across creative marketing and project development. Managed social media content and brand communications while assisting with interior design research, material sourcing and product selection. Conducted research into U.S. residential design trends, suppliers and products to support project development. Collaborated closely with the studio founder on creative concepts and project coordination.</p>
+                <p className="text-xs font-light text-stone/70 leading-relaxed text-justify">Supported a boutique U.S.-based interior design studio across social media marketing, content creation and brand communications. Developed engaging digital content to strengthen brand presence and showcase the studio’s work, alongside providing interior design assistance through design research, material sourcing and product selection.</p>
               </WorkEntry>
 
               <WorkEntry dates={['Jul 2024 –', 'Jun 2026']} company="Silvio Rech and Lesley Carstens" role="Interior Architect · Johannesburg, South Africa">
