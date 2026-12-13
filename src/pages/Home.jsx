@@ -61,11 +61,13 @@ export default function Home() {
           <div className="grid md:grid-cols-[200px_1fr] gap-8 md:gap-16 items-start">
             <p className="text-xs tracking-[0.2em] uppercase text-sage font-semibold pt-1">Work Experience</p>
             <div className="space-y-6">
+              <WorkEntry dates={['Sep 2026 –', 'Present']} company="Mehrai Design" role="Interior Designer · London, UK" />
+
               <WorkEntry dates={['Jun 2026 –', 'Present']} company="Artala" role="Freelance Social Media Consultant · Remote">
                 <p className="text-xs font-light text-stone/70 leading-relaxed text-justify">Supported a boutique U.S.-based interior design studio across social media marketing, content creation and brand communications. Developed engaging digital content to strengthen brand presence and showcase the studio’s work, alongside providing interior design assistance through design research, material sourcing and product selection.</p>
               </WorkEntry>
 
-              <WorkEntry dates={['Jul 2024 –', 'Jun 2026']} company="Silvio Rech and Lesley Carstens" role="Interior Architect · Johannesburg, South Africa">
+              <WorkEntry dates={['Jul 2024 –', 'Jun 2026']} company="Silvio Rech and Lesley Carstens" role="Interior Designer · Johannesburg, South Africa">
                 <p className="text-xs font-light text-stone/70 leading-relaxed text-justify">During my time here, I collaborated with a team of five interior designers and five architects on the design of a luxury resort in the Seychelles, which featured a beach restaurant, pool deck, 21 villas and a spa. While I contributed to the interior design of the various buildings (villas, restaurant and pool deck), my primary focus was the spa and wellness center. A $10 million project where I worked closely with one other interior designer and three architects. My interior design colleague and I were responsible for the complete interior design scope of the spa. My focus included custom joinery and FF&amp;E, furniture layouts, reflected ceiling plans and coordination with electrical and plumbing systems. I also prepared schedules, tender documentation and 3D visualizations, while developing client presentations and liaising with contractors to ensure seamless project delivery. The project was executed using Revit, Enscape, Lumion and SketchUp.</p>
                 <p className="text-xs font-light text-stone/70 leading-relaxed text-justify">I also had the opportunity to travel to Namibia toward the end of 2025 for a client project, working on a Games Area that included an indoor pickle and padel court, game rooms, a gym and a pavilion.</p>
               </WorkEntry>
